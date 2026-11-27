@@ -1,0 +1,84 @@
+{
+  "task_id": "4b491d44-5a75-4794-b2cf-b134b5d506fa",
+  "task_type": "InstructTextTask",
+  "train_model": "unsloth/Llama-3.2-1B-Instruct",
+  "eval_model": "unsloth/Llama-3.2-1B-Instruct",
+  "hours_to_complete": 0.75,
+  "dataset_type": {
+    "field_system": null,
+    "field_instruction": "instruct",
+    "field_input": null,
+    "field_output": "output",
+    "format": null,
+    "no_input_format": null
+  },
+  "use_kl": false,
+  "kl_coef": null,
+  "leaderboard": [
+    {
+      "hotkey": "5Eh6F11Zx8BKhNop4i5P6QHQFWdjiRhCeVyxctLf5EoFLoUm",
+      "rank": 1,
+      "test_loss": 0.6640903353691101
+    },
+    {
+      "hotkey": "5CkYizfLyb5hLmcK4WtBGG13WKTQrynHBEV6qC23748g17zC",
+      "rank": 2,
+      "test_loss": 0.6645553112030029
+    },
+    {
+      "hotkey": "5DXpbRV88nHEVGqjjcfSxsTGmskHNyU4ioEWxDKdQRKyxnkP",
+      "rank": 3,
+      "test_loss": 0.6651536226272583
+    },
+    {
+      "hotkey": "5DXVNvDmGZqdXbqRzsJZdJVoAgbLdhdFrrrmtAAfsh4QkGUU",
+      "rank": 4,
+      "test_loss": 0.6732372641563416
+    },
+    {
+      "hotkey": "5DDVSRDLbcd57ZHnzFNjHdvcffekjiRdRJeBfWUHeSkWFprv",
+      "rank": 5,
+      "test_loss": 0.6756305694580078
+    },
+    {
+      "hotkey": "5FW2EqiCeLknueng7Bp9rj4JrPNv5F6nxNg7yUtART6U1odT",
+      "rank": 6,
+      "test_loss": 0.6766760349273682
+    },
+    {
+      "hotkey": "5FEubABjtgJayafh4r2GttwZvURQprMvDC9qa7PDzAA3xAmj",
+      "rank": 7,
+      "test_loss": 0.6792892813682556
+    },
+    {
+      "hotkey": "5FtF14uZ1mACHivSorX8nTn8gx3AdTATAhV7CZShGTtHsb3u",
+      "rank": 8,
+      "test_loss": 0.6832547783851624
+    },
+    {
+      "hotkey": "5CJgoMb6thHAYV3LrnmDUf6SwHm39cbPEBmtw36dMyvgS1Vc",
+      "rank": 9,
+      "test_loss": 0.6839999556541443
+    },
+    {
+      "hotkey": "5E2fNjMWkC7NhjFsobwdDT1ym9R8ws7iDMnaZtE1RcnAsfZf",
+      "rank": 10,
+      "test_loss": 0.6865057945251465
+    },
+    {
+      "hotkey": "5EcZmz41oFGaJVte8DEzuGd8QyBBxjhTobhrK4A5y4b1Q24Y",
+      "rank": 11,
+      "test_loss": 0.6908645629882812
+    },
+    {
+      "hotkey": "5EhyCWPuyYUDD5RMQ8FM5jknMqfTtSQZ3a3PDARRhjSdCAYb",
+      "rank": 12,
+      "test_loss": 0.6939905285835266
+    },
+    {
+      "hotkey": "5Fk9K4EVdoAF2vHHWGE3QQpP5GG5YAz7kKHQVx7wNPszU4ah",
+      "rank": 13,
+      "test_loss": 0.7096751928329468
+    }
+  ]
+}
